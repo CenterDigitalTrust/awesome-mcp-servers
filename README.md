@@ -5550,3 +5550,4 @@ Now Claude can answer questions about writing MCP servers and how they work
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
  </picture>
 </a>
+- [Digital Trust Agent Bureau & Free Utilities](https://notar.digitaltrust.living/v1/free) - Remote Streamable HTTP MCP (`https://notar.digitaltrust.living/bureau-mcp`) with 6 free deterministic agent utilities (Web-to-Markdown + anti-prompt-injection, Doc-to-JSON, npm/PyPI Package Guard, EVM/Solana Pre-Sign Decoder, B2B IBAN/VAT Compliance, SEC EDGAR) and Know-Your-Agent (KYA) verification.
